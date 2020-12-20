@@ -1,0 +1,48 @@
+# Standards
+
+Modules should
+* have one or more functions in them
+* have a valid accompanying module manifest
+
+Module manifests should
+* have all functions from the module referenced in the FunctionsToExport property
+
+Module functions and script files should
+* have help text detailing the function of the code at the top (For functions this must be inside the function)
+* have a [CmdletBinding()] property
+* have an [OutputType()] property that must contain one or more OutputTypes
+* have a param block
+* have any parameters in the param block details as .PARAMETER in the help text
+* have variable types for all parameter
+* have the keyword function and the name of the function on the same line
+* use PowerShell approved verbs and singular nouns [(for v5.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-5.1) or [(for v7.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-7.1)
+
+Examples of valid function layout:
+```
+function Get-File {
+    <#
+        .SYNOPSIS
+        Get the content of the file
+
+        .DESCRIPTION
+        Get and return the content of the passed PowerShell file
+
+        .PARAMETER Path
+        A string containing PowerShell filename
+
+        .EXAMPLE
+        Get-File -Path $File
+
+    #>
+    [CmdletBinding()]
+    [OutputType([System.String[]])]
+    param (
+        [string]$Path
+    )
+
+    $fileContent = Get-Content -Path $Path -Raw
+
+    return $fileContent
+
+}
+```
