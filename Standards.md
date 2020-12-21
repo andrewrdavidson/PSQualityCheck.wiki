@@ -12,12 +12,12 @@ Module functions and script files should
 * have a [CmdletBinding()] property
 * have an [OutputType()] property that must contain one or more OutputTypes
 * have a param block
-* have any parameters in the param block details as .PARAMETER in the help text
-* have variable types for all parameter
+* have any parameters in the param block detailed with a .PARAMETER in the help text
+* have variable types for all parameters
 * have the keyword function and the name of the function on the same line
-* use PowerShell approved verbs and singular nouns [(for v5.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-5.1) or [(for v7.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-7.1)
+* use PowerShell approved verbs and singular nouns. For approved verbs see [(for v5.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-5.1) or [(for v7.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-7.1)
 
-Examples of valid function layout:
+An example of a valid functions layout:
 ```
 function Get-File {
     <#
@@ -37,6 +37,7 @@ function Get-File {
     [CmdletBinding()]
     [OutputType([System.String[]])]
     param (
+        [parameter(Mandatory = $true)]
         [string]$Path
     )
 
