@@ -1,5 +1,7 @@
 # Future Plans
 
+These plans are subject to change, if there is something that you think would be useful please use the [Discussions](https://github.com/andrewrdavidson/PSQualityCheck/discussions) area and we can talk it through
+
 ## Release 1.1
 
 - improve the quality of existing components
