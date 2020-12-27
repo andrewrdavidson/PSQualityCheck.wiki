@@ -21,4 +21,6 @@ These plans are subject to change, if there is something that you think would be
 
 ## Release 1.4 and beyond
 
-TBD
+- Merge in the source (which is currently here [source](https://github.com/andrewrdavidson/powershell-quality-checks))
+- Create build system to auto-compile the module and publish here
+- Publish to PSGallery
