@@ -5,7 +5,7 @@ Modules should
 * have a valid accompanying module manifest
 
 Module manifests should
-* have all functions from the module referenced in the FunctionsToExport property
+* have all functions from the module exported
 
 Module functions and script files should
 * have help text detailing the function of the code at the top (For functions this must be inside the function)
