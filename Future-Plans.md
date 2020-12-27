@@ -1,0 +1,22 @@
+# Future Plans
+
+## Release 1.1
+
+- improve the quality of existing components
+  - refactor to improve code clarity and consistency
+  - improve error message/failed test messages so that that are more meaningful
+- add the ability to export the pester test results
+- further testing on different platforms (Server 2016, Server 2019, PowerShell 6.x, PowerShell 4.x, PowerShell 7.2)
+
+## Release 1.2
+
+- add the ability to specify which tests to run
+- add the ability to specify which tests to not run
+
+## Release 1.3
+
+- add commandlets to manage the HelpElementRules.psd1 datafile for help comment quality checks
+
+## Release 1.4 and beyond
+
+TBD
