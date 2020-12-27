@@ -41,3 +41,6 @@ This will display a summary of the checks performed (example below uses sample d
     Extracted function script tests           22   330    309      0      21
     Total                                     24   346    325      0      21
 
+## Future Plans
+
+The plan for the future of the module is detailed here: [Future Plans](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Future-Plans)
