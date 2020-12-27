@@ -4,6 +4,14 @@
 
 This is a PowerShell module which runs a series of Pester 5 tests to validate code quality against it's rules
 
+## Standards
+
+The standards that these scripts are enforcing are detailed here: [Standards](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Standards)
+
+## Rules
+
+The rules that are tested are detailed here: [Module Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Module-Tests) and here: [Script Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Script-Tests)
+
 ## Basic usage
 
 Check the folder C:\Scripts:
