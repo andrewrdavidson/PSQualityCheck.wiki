@@ -7,7 +7,7 @@ These plans are subject to change, if there is something that you think would be
 - improve the quality of existing components
   - refactor to improve code clarity and consistency
   - improve error message/failed test messages so that they are more meaningful
-- Merge in the source (which is currently here [source](https://github.com/andrewrdavidson/powershell-quality-checks))
+- Merge in the source (done - which is now here [source](https://github.com/andrewrdavidson/PSQualityCheck/tree/main/Source))
   - add unit tests
   - add integration tests
 
