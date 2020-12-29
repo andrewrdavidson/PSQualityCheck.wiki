@@ -2,11 +2,14 @@
 
 These plans are subject to change, if there is something that you think would be useful please use the [Discussions](https://github.com/andrewrdavidson/PSQualityCheck/discussions) area and we can talk it through
 
-## Release 1.1
+## Release 1.0.x
 
 - improve the quality of existing components
   - refactor to improve code clarity and consistency
   - improve error message/failed test messages so that that are more meaningful
+
+## Release 1.1
+
 - add the ability to export the pester test results
 - further testing on different platforms (Server 2016, Server 2019, PowerShell 6.x, PowerShell 4.x, PowerShell 7.2)
 
