@@ -6,7 +6,7 @@ These plans are subject to change, if there is something that you think would be
 
 - improve the quality of existing components
   - refactor to improve code clarity and consistency
-  - improve error message/failed test messages so that that are more meaningful
+  - improve error message/failed test messages so that they are more meaningful
 
 ## Release 1.1
 
