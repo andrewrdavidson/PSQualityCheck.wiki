@@ -8,6 +8,8 @@ These plans are subject to change, if there is something that you think would be
   - refactor to improve code clarity and consistency
   - improve error message/failed test messages so that they are more meaningful
 - Merge in the source (which is currently here [source](https://github.com/andrewrdavidson/powershell-quality-checks))
+  - add unit tests
+  - add integration tests
 
 ## Release 1.1
 
