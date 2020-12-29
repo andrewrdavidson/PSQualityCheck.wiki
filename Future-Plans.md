@@ -7,6 +7,7 @@ These plans are subject to change, if there is something that you think would be
 - improve the quality of existing components
   - refactor to improve code clarity and consistency
   - improve error message/failed test messages so that they are more meaningful
+- Merge in the source (which is currently here [source](https://github.com/andrewrdavidson/powershell-quality-checks))
 
 ## Release 1.1
 
@@ -24,6 +25,5 @@ These plans are subject to change, if there is something that you think would be
 
 ## Release 1.4 and beyond
 
-- Merge in the source (which is currently here [source](https://github.com/andrewrdavidson/powershell-quality-checks))
-- Create build system to auto-compile the module and publish here
+- Create build system to auto-compile the module and publish to the PSGallery
 - Work out a way to handle public/private functions
