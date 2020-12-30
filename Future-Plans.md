@@ -10,6 +10,8 @@ These plans are subject to change, if there is something that you think would be
 - Merge in the source (done - which is now here [source](https://github.com/andrewrdavidson/PSQualityCheck/tree/main/Source))
   - add unit tests
   - add integration tests
+- Switch `-Path` parameter to only search that path for files
+  - add a `-Recurse` flag to allow recursive search of paths
 
 ## Release 1.1
 
