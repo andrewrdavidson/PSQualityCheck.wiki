@@ -16,12 +16,13 @@ These plans are subject to change, if there is something that you think would be
 ## Release 1.1
 
 - add the ability to export the pester test results
-- further testing on different platforms (Server 2016, Server 2019, PowerShell 6.x, PowerShell 4.x, PowerShell 7.2)
+- add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
+- further testing on different platforms (Server 2016, Server 2019, PowerShell 6.x, PowerShell 4.x ?, PowerShell 7.2)
 
 ## Release 1.2
 
-- add the ability to specify which tests to run
-- add the ability to specify which tests to not run
+- add the ability to specify which tests to run (`-Include`)
+- add the ability to specify which tests to not run (`-Exlude`)
 
 ## Release 1.3
 
