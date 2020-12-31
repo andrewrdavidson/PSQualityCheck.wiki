@@ -10,6 +10,7 @@ These plans are subject to change, if there is something that you think would be
 - improve the quality of existing components
   - refactor to improve code clarity and consistency
   - improve error message/failed test messages so that they are more meaningful
+- further testing on different platforms (Server 2016, Server 2019, PowerShell 6.x, PowerShell 4.x ?, PowerShell 7.2)
 
 ## Release 1.1
 
@@ -17,7 +18,6 @@ These plans are subject to change, if there is something that you think would be
   - add a `-Recurse` flag to allow recursive search of paths
 - add the ability to export the pester test results
 - add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
-- further testing on different platforms (Server 2016, Server 2019, PowerShell 6.x, PowerShell 4.x ?, PowerShell 7.2)
 
 ## Release 1.2
 
