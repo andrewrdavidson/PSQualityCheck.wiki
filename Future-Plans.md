@@ -4,6 +4,7 @@ These plans are subject to change, if there is something that you think would be
 
 ## Release 1.0.x
 
+- ~~Publish in PSGallery~~ (published here: https://www.powershellgallery.com/packages/PSQualityCheck)
 - ~~Merge in the source~~ (is now here: [source](https://github.com/andrewrdavidson/PSQualityCheck/tree/main/Source))
   - add unit tests [**IN PROGRESS**]
   - add integration tests
