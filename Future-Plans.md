@@ -4,12 +4,12 @@ These plans are subject to change, if there is something that you think would be
 
 ## Release 1.0.x
 
+- ~~Merge in the source~~ (is now here: [source](https://github.com/andrewrdavidson/PSQualityCheck/tree/main/Source))
+  - add unit tests [**IN PROGRESS**]
+  - add integration tests
 - improve the quality of existing components
   - refactor to improve code clarity and consistency
   - improve error message/failed test messages so that they are more meaningful
-- Merge in the source (done - which is now here [source](https://github.com/andrewrdavidson/PSQualityCheck/tree/main/Source))
-  - add unit tests
-  - add integration tests
 - Switch `-Path` parameter to only search that path for files
   - add a `-Recurse` flag to allow recursive search of paths
 
