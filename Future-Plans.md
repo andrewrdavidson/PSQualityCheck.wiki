@@ -15,7 +15,10 @@ If there is something that you think would be useful please use the [Discussions
 
 ## Release 1.1
 
-- Switch `-Path` parameter to only search that path for files
+- change `-SonarQubeRulesPath` to be more more generic
+  - make it take multiple sets of rules
+  - allow tests to make use of multiple rule sets 
+- switch `-Path` parameter to only search that path for files
   - add a `-Recurse` flag to allow recursive search of paths
 - add the ability to export the pester test results
 - add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
