@@ -6,9 +6,9 @@ These plans are subject to change, if there is something that you think would be
 
 - ~~Publish in PSGallery~~ (published here: https://www.powershellgallery.com/packages/PSQualityCheck)
 - ~~Merge in the source~~ (is now here: [source](https://github.com/andrewrdavidson/PSQualityCheck/tree/main/Source))
+- improve the quality of existing components
   - add unit tests [**IN PROGRESS**]
   - add integration tests
-- improve the quality of existing components
   - refactor to improve code clarity and consistency
   - improve error message/failed test messages so that they are more meaningful
 - further testing on different platforms (Server 2016, Server 2019, PowerShell 6.x, PowerShell 4.x ?, PowerShell 7.2)
