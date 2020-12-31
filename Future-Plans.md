@@ -15,7 +15,7 @@ If there is something that you think would be useful please use the [Discussions
 
 ## Release 1.1
 
-- change `-SonarQubeRulesPath` to be more more generic
+- change `-SonarQubeRulesPath` to be more generic
   - make it take multiple sets of rules
   - allow tests to make use of multiple rule sets 
 - switch `-Path` parameter to only search that path for files
