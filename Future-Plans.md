@@ -16,8 +16,8 @@ If there is something that you think would be useful please use the [Discussions
 ## Release 1.1
 
 - change `-SonarQubeRulesPath` to be more generic
-  - make it take multiple sets of rules
-  - allow tests to make use of multiple rule sets 
+  - allow parameter to take multiple sets of rules
+  - modify tests to call PSScriptAnayzer with each rule set
 - switch `-Path` parameter to only search that path for files
   - add a `-Recurse` flag to allow recursive search of paths
 - add the ability to export the pester test results
