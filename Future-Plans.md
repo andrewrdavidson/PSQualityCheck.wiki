@@ -11,7 +11,13 @@ If there is something that you think would be useful please use the [Discussions
   - add integration tests
   - refactor to improve code clarity and consistency
   - improve error message/failed test messages so that they are more meaningful
-- further testing on different platforms (Server 2016, Server 2019, PowerShell 6.x, PowerShell 4.x ?, PowerShell 7.2)
+- further testing on different platforms 
+  - Server 2016
+  - Server 2019
+  - PowerShell 4.x ?
+  - PowerShell 6.x
+  - PowerShell 7.2
+  - Extra PSScriptAnalyzer rules (used by VSCode)
 
 ## Release 1.1
 
