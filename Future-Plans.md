@@ -39,9 +39,13 @@ If there is something that you think would be useful please use the [Discussions
 ## Release 1.3
 
 - add commandlets to manage the HelpElementRules.psd1 datafile for help comment quality checks
-- add parameter to allow HelpElementsRules.psd1 file/location to be specified
+- add parameter to allow HelpElementsRules.psd1 file/location to be specified (`-HelpRules`)
 
-## Release 1.4 and beyond
+## Release 1.4
 
-- Create build system to auto-compile the module and publish to the PSGallery
-- Work out a way to handle public/private functions
+- work out a way to handle public/private functions
+
+## Release 1.5 and beyond
+
+- create build system to auto-compile the module and publish to the PSGallery
+- further improve help and wiki content
