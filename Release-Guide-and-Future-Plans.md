@@ -89,6 +89,8 @@ If there is something that you think would be useful please use the [Discussions
 
 - [ ] add parameter to allow HelpElementsRules.psd1 file/location to be specified (`-HelpRulesPath`)
   - [ ] make the default to the same folder as the checks (therefore making the parameter optional)
+- [ ] rename file to be HelpRules.psd1? to match parameter
+- [ ] document HelpRules file format
 
 #### Release 1.3.2
 
