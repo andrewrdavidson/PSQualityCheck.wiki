@@ -70,6 +70,7 @@ If there is something that you think would be useful please use the [Discussions
 
 - [ ] add the ability to export the pester test results (or pass pack the generated result objects)
 - [ ] add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
+- [ ] look into Format-Pester for formatting results output
 
 # Release 1.2
 
