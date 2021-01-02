@@ -59,13 +59,13 @@ If there is something that you think would be useful please use the [Discussions
 
 #### Release 1.1.2
 
-- [ ] change `-SonarQubeRulesPath` to be more generic
+- [ ] change `-SonarQubeRulesPath` to have a more generic name (`-ExtraRulesPath`)
   - [ ] allow parameter to take multiple sets of rules
-  - [ ] modify tests to call PSScriptAnayzer with each rule set
+  - [ ] modify checks to call PSScriptAnayzer with each rule set
 
 #### Release 1.1.3
 
-- [ ] add the ability to export the pester test results
+- [ ] add the ability to export the pester test results (or pass pack the generated result objects)
 - [ ] add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
 
 ## Release 1.2
