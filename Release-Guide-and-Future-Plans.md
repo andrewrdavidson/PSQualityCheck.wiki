@@ -36,11 +36,6 @@ If there is something that you think would be useful please use the [Discussions
   - [ ] refactor to improve code clarity and consistency
     - [ ] make sure the file references are all `-Path`?
   - [ ] improve error message/failed test messages so that they are more meaningful
-
-**TO BE STARTED**
-
-#### Release 1.0.11
-
 - [ ] Code fixes from faults discovered by unit testing
 
 **FURTHER TESTING**
