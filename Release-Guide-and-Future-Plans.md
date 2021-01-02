@@ -31,7 +31,10 @@ If there is something that you think would be useful please use the [Discussions
     - [ ] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
   - [ ] add integration tests
+    - [ ] module test
+    - [ ] script test
   - [ ] refactor to improve code clarity and consistency
+    - [ ] make sure the file references are all `-Path`?
   - [ ] improve error message/failed test messages so that they are more meaningful
 
 **TO BE STARTED**
