@@ -62,7 +62,7 @@ If there is something that you think would be useful please use the [Discussions
 
 #### Release 1.1.2
 
-- [ ] change `-SonarQubeRulesPath` to have a more generic name (`-ExtraRulesPath`)
+- [ ] change `-SonarQubeRulesPath` to have a more generic name (`-ExtraRulesPath` or `-ScriptAnalyzerRulesPath`)
   - [ ] allow parameter to take multiple sets of rules
   - [ ] modify checks to call PSScriptAnayzer with each rule set
 
