@@ -48,6 +48,7 @@ If there is something that you think would be useful please use the [Discussions
 - [ ] further testing on different platforms 
   - [ ] Server 2016
   - [ ] Server 2019
+  - [ ] Linux (distros to be confirmed)
   - [ ] PowerShell 4.x ?
   - [ ] PowerShell 6.x
   - [ ] PowerShell 7.2
