@@ -39,6 +39,7 @@ If there is something that you think would be useful please use the [Discussions
 ## Release 1.3
 
 - add commandlets to manage the HelpElementRules.psd1 datafile for help comment quality checks
+- add parameter to allow HelpElementsRules.psd1 file/location to be specified
 
 ## Release 1.4 and beyond
 
