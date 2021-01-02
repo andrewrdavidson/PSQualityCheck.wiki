@@ -31,8 +31,10 @@ If there is something that you think would be useful please use the [Discussions
 
 ## Release 1.2
 
-- add the ability to specify which tests to run (`-Include`)
-- add the ability to specify which tests to not run (`-Exlude`)
+- add the ability to specify which checks to run (`-Include`)
+- add the ability to specify which checks to not run (`-Exlude`)
+- add new check(s):
+  - whether or not unit tests exist for module functions
 
 ## Release 1.3
 
