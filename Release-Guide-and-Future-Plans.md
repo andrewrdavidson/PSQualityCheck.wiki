@@ -84,12 +84,18 @@ If there is something that you think would be useful please use the [Discussions
 
 #### Release 1.3.1
 
-- [ ] add parameter to allow HelpElementsRules.psd1 file/location to be specified (`-HelpRules`)
+- [ ] add parameter to allow HelpElementsRules.psd1 file/location to be specified (`-HelpRulesPath`)
+  - [ ] make the default to the same folder as the checks (therefore making the parameter optional)
 
 #### Release 1.3.2
 
 - [ ] add commandlets to manage the HelpElementRules.psd1 datafile for help comment quality checks
-  - [ ] convert to json to allow support for PowerShell 4 ? (only if rest of system appears to work under PowerShell 4)
+  - [ ] view rules
+  - [ ] add rule
+  - [ ] remove rule
+  - [ ] update rule
+  - [ ] validate rules
+- [ ] convert HelpElementRules file to be json to allow support for PowerShell 4 ? (only if rest of system appears to work under PowerShell 4)
 
 # Release 1.4
 
