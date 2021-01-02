@@ -2,7 +2,7 @@
 
 If there is something that you think would be useful please use the [Discussions](https://github.com/andrewrdavidson/PSQualityCheck/discussions) area and we can talk it through
 
-## Release 1.0
+# Release 1.0
 
 - [x] ~~Publish in PSGallery~~ (published here: https://www.powershellgallery.com/packages/PSQualityCheck)
 - [x] ~~Merge in the source~~ (is now here: [source](https://github.com/andrewrdavidson/PSQualityCheck/tree/main/Source))
@@ -50,7 +50,7 @@ If there is something that you think would be useful please use the [Discussions
   - [ ] PowerShell 7.2
   - [ ] Extra PSScriptAnalyzer rules (used by VSCode)
 
-## Release 1.1
+# Release 1.1
 
 #### Release 1.1.1
 
@@ -68,7 +68,7 @@ If there is something that you think would be useful please use the [Discussions
 - [ ] add the ability to export the pester test results (or pass pack the generated result objects)
 - [ ] add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
 
-## Release 1.2
+# Release 1.2
 
 #### Release 1.2.1
 
@@ -80,7 +80,7 @@ If there is something that you think would be useful please use the [Discussions
 - [ ] add new check(s):
   - [ ] whether or not unit tests exist for module functions
 
-## Release 1.3
+# Release 1.3
 
 #### Release 1.3.1
 
@@ -91,13 +91,13 @@ If there is something that you think would be useful please use the [Discussions
 - [ ] add commandlets to manage the HelpElementRules.psd1 datafile for help comment quality checks
   - [ ] convert to json to allow support for PowerShell 4 ? (only if rest of system appears to work under PowerShell 4)
 
-## Release 1.4
+# Release 1.4
 
 #### Release versions to be confirmed
 
 - work out a way to handle public/private functions
 
-## Release 1.5 and beyond
+# Release 1.5 and beyond
 
 #### Release versions to be confirmed
 
