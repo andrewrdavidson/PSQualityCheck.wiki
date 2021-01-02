@@ -27,7 +27,7 @@ If there is something that you think would be useful please use the [Discussions
     - [ ] Test-HelpForUnspecifiedTokens.Tests.ps1
     - [ ] Test-HelpTokensCountIsValid.Tests.ps1
     - [ ] Test-HelpTokensParamsMatch.Tests.ps1
-    - [ ] Test-HelpTokensTextIsValid.Tests.ps1
+    - [x] Test-HelpTokensTextIsValid.Tests.ps1
     - [ ] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
   - [ ] add integration tests
