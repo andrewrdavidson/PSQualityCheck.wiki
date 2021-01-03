@@ -12,35 +12,46 @@ The standards that these scripts are enforcing are detailed here: [Standards](ht
 
 The rules that are tested are detailed here: [Module Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Module-Tests) and here: [Script Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Script-Tests)
 
-## Basic usage
+## Usage
 
-Check the folder C:\Scripts:
+Import the module
+
+`Import-Module -Name PSQualityCheck`
+
+#### Check the folder C:\Scripts and all subfolders beneath it:
 
 `Invoke-PSQualityCheck -Path 'C:\Scripts'`
 
-Check the folders C:\Scripts and C:\MoreScripts':
+#### Check the folders C:\Scripts and C:\MoreScripts' and all subfolders beneath both folders:
 
 `Invoke-PSQualityCheck -Path @('C:\Scripts', 'C:\MoreScripts')`
 
-Check the file C:\Scripts\Script.ps1:
+#### Check the file C:\Scripts\Script.ps1:
 
 `Invoke-PSQualityCheck -File 'C:\Scripts\Script.ps1'`
 
-Check the file C:\Scripts\Script.ps1 with the extra PSScriptAnalyzer rules used by SonarQube:
+#### Check the files C:\Scripts\Script1.ps1, C:\Scripts\Script2.ps1:
+
+`Invoke-PSQualityCheck -File @('C:\Scripts\Script.ps1', 'C:\Scripts\Script.ps1')`
+
+#### Check the file C:\Scripts\Script.ps1 including the extra PSScriptAnalyzer rules used by SonarQube:
 
 `Invoke-PSQualityCheck -File 'C:\Scripts\Script.ps1' -SonarQubeRulesPath 'C:\SonarQubeRules'`
 
-This will display a summary of the checks performed (example below uses sample data):
+#### Check the folder C:\Scripts and all subfolders beneath it and display a summary of the checks performed:
 
 `Invoke-PSQualityCheck -Path 'C:\Scripts' -ShowCheckResults`
 
-    Name                            Files Tested Total Passed Failed Skipped
+output below uses sample data:
+
+    Test                            Files Tested Total Passed Failed Skipped
     ----                            ------------ ----- ------ ------ -------
-    Module Tests                               2    14     14      0       0
-    Extracting functions                       2     2      2      0       0
-    Extracted function script tests           22   330    309      0      21
-    Total                                     24   346    325      0      21
+    Module Tests                               3    21     20      1       0
+    Extracting functions                       3     3      3      0       0
+    Extracted function script tests           13   195     64    114      17
+    Script Tests                              17   255     78    152      25
+    Total                                     33   474    165    267      42
 
 ## Future Plans
 
-The plan for the future of the module is detailed here: [Future Plans](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Future-Plans)
+The plan for the future of the module is detailed here: [Release Guide and Future Plans](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-Guide-and-Future-Plans)
