@@ -1,27 +1,23 @@
 # Release Branch 1.0
 
 ### 1.0.9 - Fix help comments and other minor fixes
-* fixup help comments
-* fixes to OutputType in Get-FileList
-* fixes to count module objects
-* rebuilt module ready for publish
-
-Released to PSGallery
-
-Removed v1.0.7 from PSGallery
+* Fixup help comments
+* Fixes to OutputType in Get-FileList
+* Fixes to count module objects
+* Rebuilt module ready for publish
+* Released to PowerShell Gallery as v1.0.9
+* Removed v1.0.7 from PowerShell Gallery
 
 ### 1.0.8 - Added source code
 * Added source code and build script
 * Renamed Tests folder to Checks for consistency with Invoke-PSScriptCheck command to prevent confusion with unit tests (still to come)
 
-NOTE: There are no functional changes from 1.0.7
-
+NOTE: There are no functional changes from 1.0.7<br/>
 NOTE: v1.0.8 will not be uploaded to PSGallery since there is no new functionality
 
 ### 1.0.7 - Fixes to module manifest ready for publication
 * Entered more information into the module manifests ready for the module to go onto the PSGallery
- 
-First release to PSGallery
+* First release to PSGallery as v1.0.7
 
 ### 1.0.6 - Fixes to module and manifest comparisons
 * Fixed a bug where the count of modules from the manifest was not being passed back correctly.
