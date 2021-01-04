@@ -1,20 +1,4 @@
-# Release 1.0
-
-#### Releases up to 1.0.7
-
-- [x] ~~Bug fixes~~
-
-#### Release 1.0.7
-
-- [x] Publish in PSGallery (published here: https://www.powershellgallery.com/packages/PSQualityCheck)
-
-#### Release 1.0.8
-
-- [x] Documentation updates only
-
-#### Release 1.0.9
-
-- [x] Merge in the source
+For previous release see [Release History](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-History)
 
 #### Release 1.0.10 - **IN PROGESS**
 
