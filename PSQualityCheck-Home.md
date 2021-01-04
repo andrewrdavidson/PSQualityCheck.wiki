@@ -16,7 +16,7 @@ The rules that are tested are detailed here: [Module Tests](https://github.com/a
 
 ## Usage
 
-For usage examples see the main [readme.md](https://github.com/andrewrdavidson/PSQualityCheck) 
+For usage examples see the main [readme.md](https://github.com/andrewrdavidson/PSQualityCheck#Usage) 
 
 ## Future Plans
 
