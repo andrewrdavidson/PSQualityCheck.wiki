@@ -54,4 +54,4 @@ output below uses sample data:
 
 ## Future Plans
 
-The plan for the future of the module is detailed here: [Release Guide and Future Plans](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-Guide-and-Future-Plans)
+The plan for the future of the module is detailed here: [Release Plan](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-Plan)
