@@ -1,4 +1,6 @@
-For previous release see [Release History](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-History)
+For previous releases see [Release History](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-History)
+
+# Release 1.0
 
 #### Release 1.0.10 - **IN PROGESS**
 
