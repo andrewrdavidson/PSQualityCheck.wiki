@@ -1,11 +1,20 @@
-# Future Plans
-
-If there is something that you think would be useful please use the [Discussions](https://github.com/andrewrdavidson/PSQualityCheck/discussions) area and we can talk it through
-
 # Release 1.0
 
-- [x] ~~Publish in PSGallery~~ (published here: https://www.powershellgallery.com/packages/PSQualityCheck)
-- [x] ~~Merge in the source~~ (is now here: [source](https://github.com/andrewrdavidson/PSQualityCheck/tree/main/Source))
+#### Releases up to 1.0.7
+
+- [x] ~~Bug fixes~~
+
+#### Release 1.0.7
+
+- [x] Publish in PSGallery (published here: https://www.powershellgallery.com/packages/PSQualityCheck)
+
+#### Release 1.0.8
+
+- [x] Documentation updates only
+
+#### Release 1.0.9
+
+- [x] Merge in the source
 
 #### Release 1.0.10 - **IN PROGESS**
 
@@ -45,7 +54,7 @@ If there is something that you think would be useful please use the [Discussions
   - [ ] Server 2019
   - [ ] Linux (distros to be confirmed)
   - [ ] PowerShell 4.x ?
-  - [ ] PowerShell 6.x
+  - [ ] PowerShell 6.x ?
   - [ ] PowerShell 7.2
   - [ ] Extra PSScriptAnalyzer rules (used by VSCode)
 
@@ -111,3 +120,7 @@ If there is something that you think would be useful please use the [Discussions
 
 - create build system to auto-compile the module and publish to the PSGallery
 - further improve help and wiki content
+
+# Future Plans
+
+If there is something that you think would be useful please use the [Discussions](https://github.com/andrewrdavidson/PSQualityCheck/discussions) area and we can talk it through
