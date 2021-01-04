@@ -21,7 +21,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [ ] Test-HelpForRequiredTokens.Tests.ps1
     - [ ] Test-HelpForUnspecifiedTokens.Tests.ps1
     - [ ] Test-HelpTokensCountIsValid.Tests.ps1
-    - [ ] Test-HelpTokensParamsMatch.Tests.ps1
+    - [x] Test-HelpTokensParamsMatch.Tests.ps1
     - [x] Test-HelpTokensTextIsValid.Tests.ps1
     - [ ] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
