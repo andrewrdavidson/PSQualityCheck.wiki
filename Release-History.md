@@ -17,6 +17,7 @@ NOTE: v1.0.8 will not be uploaded to PSGallery since there is no new functionali
 
 ### 1.0.7 - Fixes to module manifest ready for publication
 * Entered more information into the module manifests ready for the module to go onto the PSGallery
+* Built module ready for publish
 * First release to PSGallery as v1.0.7
 
 ### 1.0.6 - Fixes to module and manifest comparisons
