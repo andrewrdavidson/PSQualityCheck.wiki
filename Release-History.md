@@ -7,6 +7,7 @@
 * rebuilt module ready for publish
 
 Released to PSGallery
+
 Removed v1.0.7 from PSGallery
 
 ### 1.0.8 - Added source code
@@ -14,6 +15,7 @@ Removed v1.0.7 from PSGallery
 * Renamed Tests folder to Checks for consistency with Invoke-PSScriptCheck command to prevent confusion with unit tests (still to come)
 
 NOTE: There are no functional changes from 1.0.7
+
 NOTE: v1.0.8 will not be uploaded to PSGallery since there is no new functionality
 
 ### 1.0.7 - Fixes to module manifest ready for publication
