@@ -5,7 +5,7 @@ Modules should
 * have a valid accompanying module manifest
 
 Module manifests should
-* have all functions from the module exported
+* have all functions from the module exported (I have plans for the support of public/private functions)
 
 Module functions and script files should
 * have help text detailing the function of the code at the top (For functions this must be inside the function)
