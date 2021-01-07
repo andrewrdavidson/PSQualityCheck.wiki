@@ -36,9 +36,10 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 **FURTHER TESTING**
 
 - [ ] further testing on different platforms 
-  - [ ] Server 2016
+  - [x] Server 2016
   - [x] Server 2019
   - [ ] Linux (distros to be confirmed)
+    - [x] Ubuntu 20.04
   - [ ] PowerShell 4.x ?
   - [ ] PowerShell 6.x ?
   - [ ] PowerShell 7.2
