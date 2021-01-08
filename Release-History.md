@@ -1,5 +1,17 @@
 # Release Branch 1.0
 
+### 1.0.10-alpha2 - Module prepared for PowerShell Gallery
+* Build module at version alpha2 for PowerShell Gallery
+* Remove version alpha1 from PowerShell Gallery as it was incorrectly built (oops!)
+* No functional changes from 1.0.10-alpha1
+
+### 1.0.10-alpha1 - Fixes and Unit tests
+* fixes to Convert-Help
+* fixes to Invoke-PSQualityCheck to support linux
+* added some unit tests
+* improved check naming to be consistent and clearer
+* various code reformat and comment updates
+
 ### 1.0.9 - Fix help comments and other minor fixes
 * Fixup help comments
 * Fixes to OutputType in Get-FileList
