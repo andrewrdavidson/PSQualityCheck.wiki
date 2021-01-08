@@ -7,7 +7,7 @@
 
 ### 1.0.10-alpha1 - Fixes and Unit tests
 * fixes to Convert-Help
-* fixes to Invoke-PSQualityCheck to support linux
+* fixes to Invoke-PSQualityCheck to support Ubuntu Linux (should be OK on other linux variants but not tested)
 * added some unit tests
 * improved check naming to be consistent and clearer
 * various code reformat and comment updates
