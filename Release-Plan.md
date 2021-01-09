@@ -15,7 +15,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Get-ParsedContent.Tests.ps1
     - [x] Get-ParsedFile.Tests.ps1
     - [x] Get-ScriptParameters.Tests.ps1
-    - [ ] Get-Token.Tests.ps1
+    - [x] Get-Token.Tests.ps1
     - [x] Get-TokenComponent.Tests.ps1
     - [x] Get-TokenMarker.Tests.ps1
     - [ ] Test-HelpForRequiredTokens.Tests.ps1
