@@ -13,7 +13,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Get-FileList.Tests.ps1
     - [x] Get-FunctionCount.Tests.ps1
     - [x] Get-ParsedContent.Tests.ps1
-    - [ ] Get-ParsedFile.Tests.ps1
+    - [x] Get-ParsedFile.Tests.ps1
     - [ ] Get-ScriptParameters.Tests.ps1
     - [ ] Get-Token.Tests.ps1
     - [x] Get-TokenComponent.Tests.ps1
