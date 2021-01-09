@@ -8,7 +8,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
   - [ ] add unit tests
     - [ ] Invoke-PSQualityCheck.Tests.ps1
     - [x] Convert-Help.Tests.ps1
-    - [ ] Export-FunctionsFromModule.Tests.ps1
+    - [x] Export-FunctionsFromModule.Tests.ps1
     - [x] Get-FileContent.Tests.ps1
     - [x] Get-FileList.Tests.ps1
     - [ ] Get-FunctionCount.Tests.ps1
