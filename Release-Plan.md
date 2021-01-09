@@ -10,7 +10,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Convert-Help.Tests.ps1
     - [ ] Export-FunctionsFromModule.Tests.ps1
     - [x] Get-FileContent.Tests.ps1
-    - [ ] Get-FileList.Tests.ps1
+    - [x] Get-FileList.Tests.ps1
     - [ ] Get-FunctionCount.Tests.ps1
     - [x] Get-ParsedContent.Tests.ps1
     - [ ] Get-ParsedFile.Tests.ps1
