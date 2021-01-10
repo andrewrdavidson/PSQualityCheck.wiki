@@ -6,7 +6,6 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 - [ ] improve the quality of existing components
   - [ ] add unit tests
-    - [ ] Invoke-PSQualityCheck.Tests.ps1
     - [x] Convert-Help.Tests.ps1
     - [x] Export-FunctionsFromModule.Tests.ps1
     - [x] Get-FileContent.Tests.ps1
@@ -25,9 +24,6 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Test-HelpTokensTextIsValid.Tests.ps1
     - [ ] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
-  - [ ] add integration tests
-    - [ ] module test
-    - [ ] script test
   - [ ] refactor to improve code clarity and consistency
     - [ ] make sure the file references are all `-Path`?
   - [ ] improve error message/failed test messages so that they are more meaningful
@@ -35,15 +31,11 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 **FURTHER TESTING**
 
-- [ ] further testing on different platforms 
+- [x] further testing on different platforms 
   - [x] Server 2016
   - [x] Server 2019
-  - [ ] Linux (distros to be confirmed)
+  - [x] Linux (distros to be confirmed)
     - [x] Ubuntu 20.04
-  - [ ] PowerShell 4.x ?
-  - [ ] PowerShell 6.x ?
-  - [ ] PowerShell 7.2
-  - [ ] Extra PSScriptAnalyzer rules (used by VSCode)
 
 # Release 1.1
 
@@ -58,6 +50,27 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 - [ ] add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
 - [ ] look into Format-Pester for formatting results output
 
+#### Release 1.1.2
+
+- [ ] add integration tests
+    - [ ] module test
+    - [ ] script test
+- [ ] Code fixes from faults discovered by testing
+
+#### Release 1.1.3 
+
+- [ ] further testing on different platforms 
+  - [x] Server 2016
+  - [x] Server 2019
+  - [ ] Linux (distros to be confirmed)
+    - [x] Ubuntu 20.04
+    - [ ] Other distros
+  - [ ] PowerShell 4.x ?
+  - [ ] PowerShell 6.x ?
+  - [ ] PowerShell 7.2
+  - [ ] Extra PSScriptAnalyzer rules (used by VSCode)
+- [ ] Code fixes from faults discovered by testing
+ 
 # Release 1.2
 
 #### Release 1.2.0
