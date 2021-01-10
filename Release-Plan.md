@@ -18,7 +18,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Get-Token.Tests.ps1
     - [x] Get-TokenComponent.Tests.ps1
     - [x] Get-TokenMarker.Tests.ps1
-    - [ ] Test-HelpForRequiredTokens.Tests.ps1
+    - [x] Test-HelpForRequiredTokens.Tests.ps1
     - [ ] Test-HelpForUnspecifiedTokens.Tests.ps1
     - [ ] Test-HelpTokensCountIsValid.Tests.ps1
     - [x] Test-HelpTokensParamsMatch.Tests.ps1
