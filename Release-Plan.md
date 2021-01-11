@@ -2,41 +2,6 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 # Release 1.0
 
-#### Release 1.0.10 - **PREPARING RELEASE**
-
-- [x] improve the quality of existing components
-  - [x] add unit tests
-    - [x] Convert-Help.Tests.ps1
-    - [x] Export-FunctionsFromModule.Tests.ps1
-    - [x] Get-FileContent.Tests.ps1
-    - [x] Get-FileList.Tests.ps1
-    - [x] Get-FunctionCount.Tests.ps1
-    - [x] Get-ParsedContent.Tests.ps1
-    - [x] Get-ParsedFile.Tests.ps1
-    - [x] Get-ScriptParameters.Tests.ps1
-    - [x] Get-Token.Tests.ps1
-    - [x] Get-TokenComponent.Tests.ps1
-    - [x] Get-TokenMarker.Tests.ps1
-    - [x] Test-HelpForRequiredTokens.Tests.ps1
-    - [x] Test-HelpForUnspecifiedTokens.Tests.ps1
-    - [x] Test-HelpTokensCountIsValid.Tests.ps1
-    - [x] Test-HelpTokensParamsMatch.Tests.ps1
-    - [x] Test-HelpTokensTextIsValid.Tests.ps1
-    - [x] Test-ImportModuleIsValid.Tests.ps1
-    - [x] Test-ParameterVariablesHaveType.Tests.ps1
-  - [x] code fixes from faults discovered by unit testing
-  - [x] make tests follow Pester 5 rules (don't leave Pester 4isms in that just happen to work)
-- [x] refactor to improve code clarity and consistency
-  - [x] make sure the file references are all `-Path`?
-
-**FURTHER TESTING**
-
-- [x] further testing on different platforms 
-  - [x] Server 2016
-  - [x] Server 2019
-  - [x] Linux (distros to be confirmed)
-    - [x] Ubuntu 20.04
-
 # Release 1.1
 
 #### Release 1.1.0
