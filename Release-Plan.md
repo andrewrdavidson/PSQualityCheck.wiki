@@ -24,10 +24,10 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Test-HelpTokensTextIsValid.Tests.ps1
     - [x] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
-  - [x] Code fixes from faults discovered by unit testing
+  - [x] code fixes from faults discovered by unit testing
 - [ ] refactor to improve code clarity and consistency
   - [x] make sure the file references are all `-Path`?
-  - [ ] make tests follow Pester 5 rules (don't leave Pester 4isms in that just happen to work)?
+  - [ ] make tests follow Pester 5 rules (don't leave Pester 4isms in that just happen to work)
 
 **FURTHER TESTING**
 
@@ -55,7 +55,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 - [ ] add integration tests
     - [ ] module test
     - [ ] script test
-    - [ ] Code fixes from faults discovered by testing
+    - [ ] code fixes from faults discovered by testing
 - [ ] improve error message/failed test messages so that they are more meaningful
 
 #### Release 1.1.3 
@@ -70,7 +70,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
   - [ ] PowerShell 6.x ?
   - [ ] PowerShell 7.2
   - [ ] Extra PSScriptAnalyzer rules (used by VSCode)
-- [ ] Code fixes from faults discovered by testing
+  - [ ] code fixes from faults discovered by testing
  
 # Release 1.2
 
