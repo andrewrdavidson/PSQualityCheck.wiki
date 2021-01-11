@@ -25,9 +25,9 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
   - [ ] refactor to improve code clarity and consistency
-    - [ ] make sure the file references are all `-Path`?
+    - [x] make sure the file references are all `-Path`?
   - [ ] improve error message/failed test messages so that they are more meaningful
-- [ ] Code fixes from faults discovered by unit testing
+- [x] Code fixes from faults discovered by unit testing
 
 **FURTHER TESTING**
 
