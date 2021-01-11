@@ -28,7 +28,6 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 - [ ] refactor to improve code clarity and consistency
   - [x] make sure the file references are all `-Path`?
   - [ ] make tests follow Pester 5 rules (don't leave Pester 4isms in that just happen to work)?
-  - [ ] improve error message/failed test messages so that they are more meaningful
 
 **FURTHER TESTING**
 
@@ -56,7 +55,8 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 - [ ] add integration tests
     - [ ] module test
     - [ ] script test
-- [ ] Code fixes from faults discovered by testing
+    - [ ] Code fixes from faults discovered by testing
+- [ ] improve error message/failed test messages so that they are more meaningful
 
 #### Release 1.1.3 
 
