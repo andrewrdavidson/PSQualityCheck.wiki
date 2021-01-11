@@ -1,7 +1,5 @@
 For previous releases see [Release History](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-History)
 
-# Release 1.0
-
 # Release 1.1
 
 #### Release 1.1.0
