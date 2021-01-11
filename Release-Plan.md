@@ -24,10 +24,11 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Test-HelpTokensTextIsValid.Tests.ps1
     - [x] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
-  - [ ] refactor to improve code clarity and consistency
-    - [x] make sure the file references are all `-Path`?
+  - [x] Code fixes from faults discovered by unit testing
+- [ ] refactor to improve code clarity and consistency
+  - [x] make sure the file references are all `-Path`?
+  - [ ] make tests follow Pester 5 rules (don't leave Pester 4isms in that just happen to work)?
   - [ ] improve error message/failed test messages so that they are more meaningful
-- [x] Code fixes from faults discovered by unit testing
 
 **FURTHER TESTING**
 
