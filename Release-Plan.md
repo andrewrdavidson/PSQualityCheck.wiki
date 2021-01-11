@@ -22,7 +22,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Test-HelpTokensCountIsValid.Tests.ps1
     - [x] Test-HelpTokensParamsMatch.Tests.ps1
     - [x] Test-HelpTokensTextIsValid.Tests.ps1
-    - [ ] Test-ImportModuleIsValid.Tests.ps1
+    - [x] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
   - [ ] refactor to improve code clarity and consistency
     - [ ] make sure the file references are all `-Path`?
