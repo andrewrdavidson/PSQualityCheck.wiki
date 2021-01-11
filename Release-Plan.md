@@ -2,9 +2,9 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 # Release 1.0
 
-#### Release 1.0.10 - **IN PROGESS**
+#### Release 1.0.10 - **PREPARING RELEASE**
 
-- [ ] improve the quality of existing components
+- [x] improve the quality of existing components
   - [x] add unit tests
     - [x] Convert-Help.Tests.ps1
     - [x] Export-FunctionsFromModule.Tests.ps1
@@ -25,7 +25,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
     - [x] Test-ImportModuleIsValid.Tests.ps1
     - [x] Test-ParameterVariablesHaveType.Tests.ps1
   - [x] code fixes from faults discovered by unit testing
-  - [ ] make tests follow Pester 5 rules (don't leave Pester 4isms in that just happen to work)
+  - [x] make tests follow Pester 5 rules (don't leave Pester 4isms in that just happen to work)
 - [x] refactor to improve code clarity and consistency
   - [x] make sure the file references are all `-Path`?
 
