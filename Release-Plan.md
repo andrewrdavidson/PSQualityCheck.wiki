@@ -5,7 +5,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 #### Release 1.0.10 - **IN PROGESS**
 
 - [ ] improve the quality of existing components
-  - [ ] add unit tests
+  - [x] add unit tests
     - [x] Convert-Help.Tests.ps1
     - [x] Export-FunctionsFromModule.Tests.ps1
     - [x] Get-FileContent.Tests.ps1
