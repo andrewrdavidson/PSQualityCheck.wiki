@@ -31,6 +31,7 @@
    * Server 2019
    * Linux
      * Ubuntu 20.04
+* includes all fixes from -alpha1 and -alpha2
 
 ### 1.0.10-alpha2 - Module prepared for PowerShell Gallery
 * Build module at version alpha2 for PowerShell Gallery
