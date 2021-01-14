@@ -2,11 +2,6 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 # Release 1.1
 
-#### Release 1.1.0
-
-- [ ] switch `-Path` parameter to only search that path for files
-  - [ ] add a `-Recurse` flag to allow recursive search of paths
-
 #### Release 1.1.1
 
 - [ ] add the ability to export the pester test results (or pass back the generated result objects)
