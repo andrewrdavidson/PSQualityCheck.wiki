@@ -1,4 +1,11 @@
-# Release Branch 1.0
+# Release 1.1
+
+#### Release 1.1.0
+
+* switch `-Path` parameter to only search that path for files
+  * add a `-Recurse` flag to allow recursive search of paths
+
+# Release 1.0
 
 ### 1.0.10 - The one with all the tests in
 
