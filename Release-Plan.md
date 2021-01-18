@@ -76,6 +76,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 #### Release versions to be confirmed
 
 - work out a way to handle public/private functions
+  - have public function all have valid verb-noun and private functions have whatever? 
 
 # Release 1.6 and beyond
 
