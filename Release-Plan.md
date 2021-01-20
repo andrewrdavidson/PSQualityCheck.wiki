@@ -4,7 +4,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 #### Release 1.1.1
 
-- [ ] add the ability to export the pester test results (or pass back the generated result objects)
+- [x] add the ability to export the pester test results (or pass back the generated result objects)
 - [ ] add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
 
 #### Release 1.1.2
