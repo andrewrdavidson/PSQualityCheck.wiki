@@ -18,9 +18,9 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
   - Gives the ability to host public and private functions and tests
 - [ ] add new check(s):
   - [ ] whether `-ProjectPath` path adheres to project template layout (folder structure)
-  - [ ] when using `-ProjectPath` - whether or not unit tests exist for module functions
-  - [ ] when using `-ProjectPath` - public functions should have verb-noun format (e.g. Get-File)
-  - [ ] when using `-ProjectPath` - private function should not have - in them (e.g. GetFile)
+  - [ ] when using `-ProjectPath` whether or not unit tests exist for module functions
+  - [ ] when using `-ProjectPath` public functions should have verb-noun format (e.g. Get-File)
+  - [ ] when using `-ProjectPath` private functions should not have - in them (e.g. GetFile)
 
 # Release 1.3
 
