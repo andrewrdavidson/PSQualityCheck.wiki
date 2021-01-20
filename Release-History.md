@@ -1,5 +1,11 @@
 # Release 1.1
 
+#### Release 1.1.1
+
+* add the ability to export the pester test results 
+* add the ability to pass back the generated result objects
+* add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
+
 #### Release 1.1.0
 
 * switch `-Path` parameter to only search that path for files
