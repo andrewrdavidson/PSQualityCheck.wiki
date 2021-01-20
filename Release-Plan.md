@@ -4,9 +4,9 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 #### Release 1.2.0
 
-- [ ] change `-SonarQubeRulesPath` to have a more generic name (`-ExtraRulesPath` or `-ScriptAnalyzerRulesPath`)
-  - [ ] allow parameter to take multiple sets of rules
-  - [ ] modify checks to call PSScriptAnayzer with each rule set
+- [x] change `-SonarQubeRulesPath` to have a more generic name (`-ExtraRulesPath` or `-ScriptAnalyzerRulesPath`)
+  - [x] allow parameter to take multiple sets of rules
+  - [x] modify checks to call PSScriptAnayzer with each rule set
 - [ ] add the ability to specify which checks to run (`-Include`)
   - [ ] if not specified then this will be equivalent to `-Include All`
 - [ ] add the ability to specify which checks to not run (`-Exlude`)
