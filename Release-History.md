@@ -1,12 +1,12 @@
 # Release 1.1
 
-#### Release 1.1.1
+### Release 1.1.1 - Export, Passthru and Configuration object
 
 * add the ability to export the pester test results 
 * add the ability to pass back the generated result objects
 * add ability to pass in Pester configuration object to allow for some configuration of running Pester tests
 
-#### Release 1.1.0
+### Release 1.1.0 - Path parameter changes and -Recurse flag added
 
 * switch `-Path` parameter to only search that path for files
   * add a `-Recurse` flag to allow recursive search of paths
