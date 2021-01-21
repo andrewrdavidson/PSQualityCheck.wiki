@@ -1,6 +1,6 @@
 # Release 1.2
 
-#### Release 1.2.0
+#### Release 1.2.0 - Include/Exclude tests
 
 * change `-SonarQubeRulesPath` to have a more generic name (`-ScriptAnalyzerRulesPath`)
   * allow parameter to take multiple sets of rules
