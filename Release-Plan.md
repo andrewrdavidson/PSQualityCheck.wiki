@@ -22,16 +22,6 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 - [ ] rename file to be HelpRules.psd1? to match parameter
 - [ ] document HelpRules file format
 
-#### Release 1.3.1
-
-- [ ] add commandlets to manage the HelpElementRules.psd1 datafile for help comment quality checks
-  - [ ] view rules
-  - [ ] add rule
-  - [ ] remove rule
-  - [ ] update rule
-  - [ ] validate rules
-- [ ] convert HelpElementRules file to be json to allow support for PowerShell 4 ? (only if rest of system appears to work under PowerShell 4)
-
 # Release 1.4
 
 #### Release 1.4.0
