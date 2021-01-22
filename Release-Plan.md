@@ -10,7 +10,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
   - [ ] whether `-ProjectPath` path adheres to project template layout (folder structure)
   - [ ] when using `-ProjectPath` whether or not unit tests exist for module functions
   - [ ] when using `-ProjectPath` public functions should have verb-noun format (e.g. Get-File)
-  - [ ] when using `-ProjectPath` private functions should not have - in them (e.g. GetFile)
+  - [ ] when using `-ProjectPath` private functions should not have `-` in them (e.g. GetFile)
 - [ ] update documentation to document project layout and additional test
 
 # Release 1.3
