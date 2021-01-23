@@ -1,17 +1,5 @@
 For previous releases see [Release History](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-History)
 
-# Release 1.2
-
-#### Release 1.2.1
-
-- [x] add `-ProjectPath` to point to the root of a project and adjust tests accordingly
-  - Gives the ability to host public and private functions and tests
-- [x] add new check(s):
-  - [x] whether `-ProjectPath` path adheres to project template layout (folder structure)
-  - [x] when using `-ProjectPath` whether or not unit tests exist for module functions
-  - [x] when using `-ProjectPath` public functions should have verb-noun format (e.g. Get-File)
-  - [x] when using `-ProjectPath` private functions should not have `-` in them (e.g. GetFile)
-
 # Release 1.3
 
 #### Release 1.3.0
