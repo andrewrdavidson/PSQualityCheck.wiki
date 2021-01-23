@@ -11,7 +11,6 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
   - [x] when using `-ProjectPath` whether or not unit tests exist for module functions
   - [x] when using `-ProjectPath` public functions should have verb-noun format (e.g. Get-File)
   - [x] when using `-ProjectPath` private functions should not have `-` in them (e.g. GetFile)
-- [ ] update documentation to document project layout and additional test
 
 # Release 1.3
 
@@ -20,6 +19,10 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 - [ ] add parameter to allow HelpElementsRules.psd1 file/location to be specified (`-HelpRulesPath`)
   - [ ] make the default to the same folder as the checks (therefore making the parameter optional)
 - [ ] rename file to be HelpRules.psd1? to match parameter
+
+#### Release 1.3.1
+
+- [ ] update documentation to document project layout and additional test
 - [ ] document HelpRules file format
 
 # Release 1.4
