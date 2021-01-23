@@ -6,7 +6,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 - [ ] add parameter to allow HelpElementsRules.psd1 file/location to be specified (`-HelpRulesPath`)
   - [ ] make the default to the same folder as the checks (therefore making the parameter optional)
-- [ ] rename file to be HelpRules.psd1? to match parameter
+- [ ] rename default file to be HelpRules.psd1? to match parameter
 
 #### Release 1.3.1
 
