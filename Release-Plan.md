@@ -4,13 +4,13 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 #### Release 1.2.1
 
-- [ ] add `-ProjectPath` to point to the root of a project and adjust tests accordingly
+- [x] add `-ProjectPath` to point to the root of a project and adjust tests accordingly
   - Gives the ability to host public and private functions and tests
-- [ ] add new check(s):
-  - [ ] whether `-ProjectPath` path adheres to project template layout (folder structure)
-  - [ ] when using `-ProjectPath` whether or not unit tests exist for module functions
-  - [ ] when using `-ProjectPath` public functions should have verb-noun format (e.g. Get-File)
-  - [ ] when using `-ProjectPath` private functions should not have `-` in them (e.g. GetFile)
+- [x] add new check(s):
+  - [x] whether `-ProjectPath` path adheres to project template layout (folder structure)
+  - [x] when using `-ProjectPath` whether or not unit tests exist for module functions
+  - [x] when using `-ProjectPath` public functions should have verb-noun format (e.g. Get-File)
+  - [x] when using `-ProjectPath` private functions should not have `-` in them (e.g. GetFile)
 - [ ] update documentation to document project layout and additional test
 
 # Release 1.3
