@@ -33,8 +33,8 @@ Projects should
 * adhere to the project structure
 
 ```
-ProjectPath
-|
+    ProjectPath
+    |
 -Source
 |     |
 |     -Module
