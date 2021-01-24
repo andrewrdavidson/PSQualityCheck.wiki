@@ -44,6 +44,3 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 - create build system to auto-compile the module and publish to the PSGallery
 - further improve help and wiki content
 
-# Future Plans
-
-If there is something that you think would be useful please use the [Discussions](https://github.com/andrewrdavidson/PSQualityCheck/discussions) area and we can talk it through
