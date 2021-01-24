@@ -64,7 +64,9 @@ When testing a project
 
 * each function file is tested as a script file
 
-An example of a valid functions layout:
+## Examples
+
+An example of a valid public function file:
 ```
 function Get-File {
     <#
