@@ -4,8 +4,7 @@
 
 # Release
 
-[Release Plan](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-Plan)
-
+[Release Plan](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-Plan)<br/>
 [Release History](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-History)
 
 # Standards
