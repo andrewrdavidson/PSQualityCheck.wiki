@@ -33,7 +33,7 @@ Test | Tag | Description
 -----|-----|------------
 Private folder exists|n/a| A `Private` folder exists
 Public folder exists|n/a| A `Public` folder exists
-Unit Test folder exists|n/a| A `Unit` folder exists in the Tests folder
+Unit Test folder exists|n/a| A corresponding module folder exists in the `Tests\Unit` folder
 
 ## For each script in the module
 Test | Tag | Description
