@@ -76,7 +76,7 @@ output below uses sample data:
 
 `$result = Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -Passthru`
 
-The `$result` variable is an object with one or more test result objects that are accessible via the object `$result.Script`
+The `$result` variable is an object with one or more test result objects that are accessible via the object e.g. `$result.Script`
 
 #### To check the folder C:\Scripts and all subfolders beneath it and export the test results
 
