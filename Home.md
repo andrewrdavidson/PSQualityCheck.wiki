@@ -2,7 +2,7 @@
 
 This is a PowerShell module which runs a series of Pester 5 tests to validate code quality. It uses a combination of Pester tests, PSScriptAnalyzer and a set of quality standards to ensure consistent quality on PowerShell scripts and modules.
 
-It is primarily a personal project to improve my programming standards and because I'm quite forgetful I wrote this to force me to be consistent!
+It is primarily a personal project to improve my programming standards and because I'm quite forgetful I wrote this to force me to be consistent! If you find it useful I am glad.
 
 ## Future Plans
 
