@@ -10,7 +10,7 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 
 #### Release 1.3.1
 
-- [ ] update documentation to document project layout and additional test
+- [x] update documentation to document project layout and additional test
 - [ ] document HelpRules file format
 
 # Release 1.4
