@@ -31,9 +31,32 @@ When testing a module, each function is extracted and is then tested as a script
 Projects should
 
 * adhere to the project structure
+
+```
+ProjectPath
+|
+-Source
+|     |
+|     -Module
+|     |     |
+|     |     -Public
+|     |     -Private
+|     -Module
+|           |
+|           -Public
+|           -Private
+-Tests
+     |
+     -Unit
+         |
+         -Module
+         -Module
+```
+
 * have one or more modules in them
   * made up of individual script functions
     * which use PowerShell approved verbs and singular nouns. For approved verbs see [(for v5.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-5.1) or [(for v7.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-7.1)
+    * public functions have a corresponding test file
 * should not have compiled modules
 
 When testing a project
