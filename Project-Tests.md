@@ -13,6 +13,8 @@ Public folder exists|| A `Public` folder exists
 Unit Test folder exists|| A `Unit` folder exists in the Tests folder
 
 ## For each script in the module
+Test | Tag | Description
+-----|-----|------------
 public script has a unit test||A correctly named unit test exists in the `Unit` tests folder
 public script has a valid verb-noun format||Conforms to the Verb-Noun structure and Verb is valid
 private script has a valid format||Does not follow Verb-Noun format (_it may follow VerbNoun format though_)
