@@ -6,4 +6,4 @@ It is primarily a personal project to improve my programming standards and becau
 
 ## Future Plans
 
-Once the module hits the 1.3 milestone everything I wanted to do has been done. In version 2 I would be looking to implement my existing tests as PSScriptAnalyzer checks, but that is a while away. I will be using this module to enforce my standards on another project I'm working on [PSMoxu](https://github.com/andrewrdavidson/PSMoxu) which is another personal project for me to learn and improve.
+Once the module hits the 1.3 milestone everything I wanted to do has been done. In version 2 I would be looking to implement my existing tests as PSScriptAnalyzer checks, but that is a while away. I will be using this module to enforce my standards on another project I'm working on, [PSMoxu](https://github.com/andrewrdavidson/PSMoxu) which is another personal project for me to learn and improve.
