@@ -15,8 +15,8 @@ Unit Test folder exists|n/a| A `Unit` folder exists in the Tests folder
 ## For each script in the module
 Test | Tag | Description
 -----|-----|------------
-public script has a unit test|n/a|A correctly named unit test exists in the `Unit` tests folder
-public script has a valid verb-noun format|n/a|Conforms to the Verb-Noun structure and Verb is valid
-private script has a valid format|n/a|Does not follow Verb-Noun format (_it may follow VerbNoun format though_)
+Public script has a unit test|n/a|A correctly named unit test exists in the `Unit` tests folder
+Public script has a valid verb-noun format|n/a|Conforms to the Verb-Noun structure and Verb is valid
+Private script has a valid format|n/a|Does not follow Verb-Noun format (_it may follow VerbNoun format though_)
 
 At the moment Project tests should not used in the `-Include` or `-Exclude` options
