@@ -58,7 +58,7 @@ Tags are available [For Module Tests](https://github.com/andrewrdavidson/PSQuali
 
 ## Getting results
 
-#### To check the folder C:\Scripts and all subfolders beneath it and display a summary of the checks performed
+#### To check the folder C:\Scripts and all subfolders beneath it and display a summary of the checks performed on screen
 
 `Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -ShowCheckResults`
 
@@ -76,7 +76,7 @@ output below uses sample data:
 
 `$result = Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -Passthru`
 
-The `$result` variable is an object with one or more test result objects that are accessible via the object e.g. `$result.Script`
+The `$result` variable is an object with one or more Pester Test Result Objects that are accessible via the object e.g. `$result.Script` would return the script Pester Test Result Object
 
 #### To check the folder C:\Scripts and all subfolders beneath it and export the test results
 
