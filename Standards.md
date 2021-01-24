@@ -35,22 +35,22 @@ Projects should
 ```
     ProjectPath
     |
--Source
-|     |
-|     -Module
-|     |     |
-|     |     -Public
-|     |     -Private
-|     -Module
-|           |
-|           -Public
-|           -Private
--Tests
-     |
-     -Unit
+    -Source
+    |     |
+    |     -Module
+    |     |     |
+    |     |     -Public
+    |     |     -Private
+    |     -Module
+    |           |
+    |           -Public
+    |           -Private
+    -Tests
          |
-         -Module
-         -Module
+         -Unit
+             |
+             -Module
+             -Module
 ```
 
 * have one or more modules in them
