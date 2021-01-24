@@ -86,7 +86,7 @@ this will place the test results (as XML files) in the current directory
 
 ## Project checks
 
-#### To check the path `C:\Scripts` as a project
+#### To check the path C:\Scripts as a project
 
 `Invoke-PSQualityCheck -ProjectPath 'C:\Scripts'`
 
