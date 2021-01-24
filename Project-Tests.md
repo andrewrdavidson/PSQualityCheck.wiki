@@ -1,5 +1,28 @@
 # Project Tests
 
+To help visualise the tests here is the project structure:
+```
+    ProjectPath
+    |
+    -Source
+    |     |
+    |     -Module
+    |     |     |
+    |     |     -Public
+    |     |     -Private
+    |     -Module
+    |           |
+    |           -Public
+    |           -Private
+    -Tests
+         |
+         -Unit
+             |
+             -Module
+             -Module
+```
+
+## For the ProjectPath
 Test | Tag | Description
 -----|-----|------------
 All | Project | Run all test (this is the default option)
