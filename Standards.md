@@ -8,7 +8,7 @@ Script files should
 * have help text detailing the function of the code at the top (For functions this must be inside the function)
 * have a [CmdletBinding()] property
 * have an [OutputType()] property that must contain one or more OutputTypes
-* have a param block
+* have a param block (_under consideration for removal and is temporarily disabled_)
 * have any parameters in the param block detailed with a .PARAMETER in the help text
 * have variable types for all parameters
 
@@ -55,8 +55,9 @@ ProjectPath
 
 * have one or more modules in them
   * made up of individual script functions
-    * which use PowerShell approved verbs and singular nouns. For approved verbs see [(for v5.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-5.1) or [(for v7.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-7.1)
+    * public functons use PowerShell approved verbs and singular nouns. For approved verbs see [(for v5.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-5.1) or [(for v7.1)](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/approved-verbs-for-windows-powershell-commands?view=powershell-7.1)
     * public functions have a corresponding test file
+    * private functions do not follow the verb-noun format
 * should not have compiled modules
 
 When testing a project
