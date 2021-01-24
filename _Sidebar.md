@@ -1,6 +1,6 @@
 # Usage
 
-[Detailed Usage](https://github.com)
+[Detailed Usage](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Usage)
 
 # Release
 
