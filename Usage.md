@@ -1,55 +1,66 @@
+# Usage
 
-## Usage
-
-#### Import the module
+## Import the module
 
 `Import-Module -Name PSQualityCheck`
 
-then run using the examples below as a guide:
+## File checks
 
-#### Check the folder C:\Scripts
-
-`Invoke-PSQualityCheck -Path 'C:\Scripts'`
-
-#### Check the folder C:\Scripts and all subfolders beneath it
-
-`Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse`
-
-#### Check the folders C:\Scripts and C:\MoreScripts'
-
-`Invoke-PSQualityCheck -Path @('C:\Scripts', 'C:\MoreScripts')`
-
-#### Check the folders C:\Scripts and C:\MoreScripts' and all subfolders beneath both folders
-
-`Invoke-PSQualityCheck -Path @('C:\Scripts', 'C:\MoreScripts') -Recurse`
-
-#### Check the file C:\Scripts\Script.ps1
+To check a single file
 
 `Invoke-PSQualityCheck -File 'C:\Scripts\Script.ps1'`
 
-#### Check the files C:\Scripts\Script1.ps1, C:\Scripts\Script2.ps1
+To check multiple files
 
 `Invoke-PSQualityCheck -File @('C:\Scripts\Script.ps1', 'C:\Scripts\Script.ps1')`
 
-#### Check the file C:\Scripts\Script.ps1 including the extra PSScriptAnalyzer rules
+To check the file C:\Scripts\Script.ps1 including the extra PSScriptAnalyzer rules
 
 `Invoke-PSQualityCheck -File 'C:\Scripts\Script.ps1' -ScriptAnalyzerRulesPath 'C:\ScriptAnalyzerRulesPath'`
 
-#### Check the folder C:\Scripts and all subfolders beneath it and run only the "ValidSyntax" test
+## Path checks
 
-`Invoke-PSQualityCheck -Path 'C:\Scripts' -ShowCheckResults -Include "ValidSyntax"`
+To check the folder C:\Scripts
+
+`Invoke-PSQualityCheck -Path 'C:\Scripts'`
+
+To check the folder C:\Scripts and all subfolders beneath it
+
+`Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse`
+
+To check the folders C:\Scripts and C:\MoreScripts
+
+`Invoke-PSQualityCheck -Path @('C:\Scripts', 'C:\MoreScripts')`
+
+To check the folders C:\Scripts and C:\MoreScripts' and all subfolders beneath both folders
+
+`Invoke-PSQualityCheck -Path @('C:\Scripts', 'C:\MoreScripts') -Recurse`
+
+## Including and Excluding tests
 
 Tags are available [For Module Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Module-Tests) and [For Script Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Script-Tests)
 
-#### Check the folder C:\Scripts and all subfolders beneath it and exclude "ValidSyntax" test
+To check the folder C:\Scripts and all subfolders beneath it and run only the "ValidSyntax" test
 
-`Invoke-PSQualityCheck -Path 'C:\Scripts' -ShowCheckResults -Exclude "ValidSyntax"`
+`Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -Include "ValidSyntax"`
 
-Tags are available [For Module Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Module-Tests) and [For Script Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Script-Tests)
+To check the folder C:\Scripts and all subfolders beneath it and run the "ValidSyntax" and "NoScriptAnalyzerFailures" tests
 
-#### Check the folder C:\Scripts and all subfolders beneath it and display a summary of the checks performed
+`Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -Include "ValidSyntax", "NoScriptAnalyzerFailures"`
 
-`Invoke-PSQualityCheck -Path 'C:\Scripts' -ShowCheckResults`
+To check the folder C:\Scripts and all subfolders beneath it and run all tests but exclude the "ValidSyntax" test
+
+`Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -Exclude "ValidSyntax"`
+
+To check the folder C:\Scripts and all subfolders beneath it and run all tests but exclude the "ValidSyntax" and "NoScriptAnalyzerFailures" tests
+
+`Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -Exclude "ValidSyntax", "NoScriptAnalyzerFailures"`
+
+## Getting results
+
+To check the folder C:\Scripts and all subfolders beneath it and display a summary of the checks performed
+
+`Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -ShowCheckResults`
 
 output below uses sample data:
 
@@ -60,3 +71,23 @@ output below uses sample data:
     Extracted function script tests           13   195     64    114      17
     Script Tests                              17   255     78    152      25
     Total                                     33   474    165    267      42
+
+To check the folder C:\Scripts and all subfolders beneath it and return the pester test objects
+
+`$result = Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -Passthru`
+
+The `$result` variable is an object with one or more test result objects that are accessible via the object `$result.Script`
+
+To check the folder C:\Scripts and all subfolders beneath it and export the test results
+
+`Invoke-PSQualityCheck -Path 'C:\Scripts' -Recurse -ExportCheckResults`
+
+this will place the test results (as XML files) in the current directory
+
+## Project checks
+
+To check the path `C:\Scripts` as a project
+
+`Invoke-PSQualityCheck -ProjectPath 'C:\Scripts'`
+
+the `-Passthru`, `-ExportCheckResults` and `-ShowCheckResults` are also available for use.
