@@ -1,6 +1,6 @@
 # Release 1.2
 
-### Release 1.2.1
+### Release 1.2.1 - Add -ProjectPath
 
 * add `-ProjectPath` to point to the root of a project and adjust tests accordingly
 * add new check(s):
