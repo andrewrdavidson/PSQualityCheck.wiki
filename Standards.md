@@ -8,7 +8,7 @@ Script files should
 * have help text detailing the function of the code at the top (For functions this must be inside the function)
 * have a [CmdletBinding()] property
 * have an [OutputType()] property that must contain one or more OutputTypes
-* have a param block (_under consideration for removal and is temporarily disabled_)
+* have a param block (_under consideration for removal and is currently disabled_)
 * have any parameters in the param block detailed with a .PARAMETER in the help text
 * have variable types for all parameters
 
