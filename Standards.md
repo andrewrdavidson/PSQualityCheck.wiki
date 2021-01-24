@@ -24,7 +24,8 @@ Module manifests should
 * have all public functions from the module exported
 * pass a test-manifest check
 
-When testing a module, each function is extracted and is then tested as a script file
+When testing a module
+* each function is extracted and is then tested as a script file
 
 ## Projects
 
