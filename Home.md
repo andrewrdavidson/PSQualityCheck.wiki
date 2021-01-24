@@ -1,23 +1,9 @@
-## Summary
+# Summary
 
 This is a PowerShell module which runs a series of Pester 5 tests to validate code quality. It uses a combination of Pester tests, PSScriptAnalyzer and a set of quality standards to ensure consistent quality on PowerShell scripts and modules.
 
-## Availability
-
-The module is available on the [PowerShell Gallery](https://www.powershellgallery.com/packages/PSQualityCheck)
-
-## Standards
-
-The standards that these scripts are enforcing are detailed here: [Standards](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Standards)
-
-## Rules
-
-The rules that are tested are detailed here: [Module Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Module-Tests) and here: [Script Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Script-Tests)
-
-## Usage
-
-For usage examples see the main [readme.md](https://github.com/andrewrdavidson/PSQualityCheck#Usage) 
+It is primarily a personal project to improve my programming standards and because I'm quite forgetful I wrote this to force me to be consistent!
 
 ## Future Plans
 
-The plan for the future of the module is detailed here: [Release Plan](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Release-Plan)
+Once the module hits the 1.3 milestone everything I wanted to do has been done. In version 2 I would be looking to implement my existing tests as PSScriptAnalyzer checks, but that is a while away. I will be using this module to enforce my standards on another project I'm working on [PSMoxu](https://github.com/andrewrdavidson/PSMoxu) which is another personal project for me to learn and improve.
