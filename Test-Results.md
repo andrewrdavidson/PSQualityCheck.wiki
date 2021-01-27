@@ -2,6 +2,7 @@
 
 |PowerShell Version|PSQualityCheck Version|Operating System Result
 |:---|:---|:---|
+|7.1.1|1.3.0|![Windows 10 - Pass](https://img.shields.io/badge/windows%2010-pass-brightgreen)|
 |7.1.1|1.2.1|![Windows 10 - Pass](https://img.shields.io/badge/windows%2010-pass-brightgreen)|
 |7.1.1|1.2.0|![Windows 10 - Pass](https://img.shields.io/badge/windows%2010-pass-brightgreen)|
 |7.1.1|1.1.1|![Windows 10 - Pass](https://img.shields.io/badge/windows%2010-pass-brightgreen)|
@@ -12,6 +13,7 @@
 
 |RuleSet|PSQualityCheck Version|PowerShell Result|
 |:---|:---|:---|
+|None|1.3.0|![PowerShell 7.1.1 - Pass](https://img.shields.io/badge/powershell%207.1.1-pass-brightgreen)|
 |None|1.2.1|![PowerShell 7.1.1 - Pass](https://img.shields.io/badge/powershell%207.1.1-pass-brightgreen)|
 |None|1.2.0|![PowerShell 7.1.1 - Pass](https://img.shields.io/badge/powershell%207.1.1-pass-brightgreen)|
 |None|1.1.1|![PowerShell 7.1.1 - Pass](https://img.shields.io/badge/powershell%207.1.1-pass-brightgreen)|
