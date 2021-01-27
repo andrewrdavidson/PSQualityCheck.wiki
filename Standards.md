@@ -89,7 +89,7 @@ The list of possible elements to choose from are:
 
 Each element is in a number sequence and they are processed in their numerical order. If a key is required then it must exist, and have between MinOccurrences and MaxOccurrences occurences in the help block under test.
 
-Note: If the test finds an element that does not appear in this list then the test will fail
+Note: If the test finds an element that does not appear in the help rules file then the test will fail
 
 An example HelpRules file is shown here:
 ```@{
