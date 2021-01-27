@@ -1,3 +1,5 @@
+This section is due for improving. Clarity required. (As well as more tests! Note: these will come after the completion of v1.4)
+
 ### PowerShell version/PSQualityCheck/Operating System testing matrix
 
 |PowerShell Version|PSQualityCheck Version|Operating System Result
