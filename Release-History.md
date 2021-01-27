@@ -3,8 +3,8 @@
 #### Release 1.3.0 - Add -HelpRulesPath
 
 * add parameter to allow HelpElementsRules.psd1 file/location to be specified (`-HelpRulesPath`)
-* rename default file to be HelpRules.psd1? to match parameter
-* update documentation to document project layout and additional test
+* renamed default file to be HelpRules.psd1 to match parameter
+* updated documentation to document project layout and additional test
 * document HelpRules file format
 
 # Release 1.2
