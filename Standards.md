@@ -65,9 +65,89 @@ When testing a project
 
 * each function file is tested as a script file
 
+## Help
+
+The HelpRules file is a HashTable of the help properties (elements) that you want to enforce in your help comments
+
+The list of possible elements to choose from are:
+
+* .SYNOPSIS
+* .DESCRIPTION
+* .PARAMETER
+* .EXAMPLE
+* .INPUTS
+* .OUTPUTS
+* .NOTES
+* .LINK
+* .COMPONENT
+* .ROLE
+* .FUNCTIONALITY
+* .FORWARDHELPTARGETNAME
+* .FORWARDHELPCATEGORY
+* .REMOTEHELPRUNSPACE
+* .EXTERNALHELP
+
+Each element is in a number sequence and they are processed in their numerical order. If a key is required then it must exist, and have between MinOccurrences and MaxOccurrences occurences in the help block under test.
+
+Note: If the test finds an element that does not appear in this list then the test will fail
+
+An example HelpRules file is shown here:
+```@{
+    '1' = @{
+        Key = '.SYNOPSIS'
+        Required = $true
+        MinOccurrences = 1
+        MaxOccurrences = 1
+    }
+    '2' = @{
+        Key = '.DESCRIPTION'
+        Required = $true
+        MinOccurrences = 1
+        MaxOccurrences = 1
+    }
+    '3' = @{
+        Key = '.PARAMETER'
+        Required = $false
+        MinOccurrences = 0
+        MaxOccurrences = 0
+    }
+    '4' = @{
+        Key = '.EXAMPLE'
+        Required = $true
+        MinOccurrences = 1
+        MaxOccurrences = 100
+        # MaxOccurrences = 1
+    }
+    '5' = @{
+        Key = '.INPUTS'
+        Required = $false
+        MinOccurrences = 0
+        MaxOccurrences = 0
+    }
+    '6' = @{
+        Key = '.OUTPUTS'
+        Required = $false
+        MinOccurrences = 0
+        MaxOccurrences = 0
+    }
+    '7' = @{
+        Key = '.NOTES'
+        Required = $false
+        MinOccurrences = 0
+        MaxOccurrences = 0
+    }
+    '8' = @{
+        Key = '.LINK'
+        Required = $false
+        MinOccurrences = 0
+        MaxOccurrences = 0
+    }
+}
+```
+
 ## Examples
 
-An example of a valid public function file:
+### An example of a valid public function file:
 ```
 function Get-File {
     <#
