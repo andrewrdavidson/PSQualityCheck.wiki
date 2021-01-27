@@ -36,6 +36,10 @@
 
 `Invoke-PSQualityCheck -Path @('C:\Scripts', 'C:\MoreScripts') -Recurse`
 
+## Specifying alternative Help Rules
+
+`Invoke-PSQualityCheck -Path @('C:\Scripts', 'C:\MoreScripts') -Recurse -HelpRulesPath 'C:\HelpRules\HelpRules.psd1'`
+
 ## Including and Excluding tests
 
 Tags are available [For Module Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Module-Tests) and [For Script Tests](https://github.com/andrewrdavidson/PSQualityCheck/wiki/Script-Tests)
