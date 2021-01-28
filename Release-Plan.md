@@ -5,8 +5,9 @@ For previous releases see [Release History](https://github.com/andrewrdavidson/P
 #### Release 1.4.0
 
 - [ ] add integration tests
-    - [ ] module test
-    - [ ] script test
+    - [ ] module check
+    - [ ] script check
+    - [ ] project check
     - [ ] code fixes from faults discovered by testing
 - [ ] improve error message/failed test messages so that they are more meaningful
 
