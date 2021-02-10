@@ -8,4 +8,4 @@ If there is something that you think would be useful please use the [Discussions
 
 ## Future Plans
 
-Once the module completes the 1.5 milestone everything I wanted to do has been done. In version 2 I would be looking to implement my existing tests as PSScriptAnalyzer checks, but that is a while away. I will be using this module to enforce my standards on another project I'm working on, [PSMoxu](https://github.com/andrewrdavidson/PSMoxu) which is another personal project for me to learn and improve.
+Once the module completes the 1.5 milestone everything I wanted to do has been done. In version 2 I would be looking to implement my existing tests as PSScriptAnalyzer checks, but that is a while away. I will be using this module to enforce my standards on another project I'm working on, [Moxu](https://github.com/andrewrdavidson/Moxu) which is another personal project for me to learn and improve.
