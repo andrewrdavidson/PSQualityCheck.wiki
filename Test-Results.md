@@ -16,7 +16,7 @@ This section is due for improving. Clarity required. (As well as more tests! Not
 
 |RuleSet|PSQualityCheck Version|PowerShell Result|
 |:---|:---|:---|
-|None|2.0.2|![PowerShell 7.4.1 - Pass](https://img.shields.io/badge/powershell%207.4.1-pass-brightgreen)![PowerShell 5.1 - Pass](https://img.shields.io/badge/powershell%205.1-pass-brightgreen)|
+|None|2.0.2|![PowerShell 7.4.1 - Pass](https://img.shields.io/badge/powershell%207.4.1-pass-brightgreen) ![PowerShell 5.1 - Pass](https://img.shields.io/badge/powershell%205.1-pass-brightgreen)|
 |None|1.3.0|![PowerShell 7.1.1 - Pass](https://img.shields.io/badge/powershell%207.1.1-pass-brightgreen)|
 |None|1.2.1|![PowerShell 7.1.1 - Pass](https://img.shields.io/badge/powershell%207.1.1-pass-brightgreen)|
 |None|1.2.0|![PowerShell 7.1.1 - Pass](https://img.shields.io/badge/powershell%207.1.1-pass-brightgreen)|
