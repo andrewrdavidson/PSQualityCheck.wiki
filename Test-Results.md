@@ -5,6 +5,7 @@ This section is due for improving.
 |PowerShell Version|PSQualityCheck Version|Operating System Result
 |:---|:---|:---|
 |7.4.1|2.0.2|![Windows 11 - Pass](https://img.shields.io/badge/windows%2011-pass-brightgreen)|
+|5.1|2.0.2|![Windows 11 - Pass](https://img.shields.io/badge/windows%2011-pass-brightgreen)|
 |7.1.1|1.3.0|![Windows 10 - Pass](https://img.shields.io/badge/windows%2010-pass-brightgreen)|
 |7.1.1|1.2.1|![Windows 10 - Pass](https://img.shields.io/badge/windows%2010-pass-brightgreen)|
 |7.1.1|1.2.0|![Windows 10 - Pass](https://img.shields.io/badge/windows%2010-pass-brightgreen)|
